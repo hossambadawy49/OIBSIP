@@ -1,58 +1,38 @@
-Iris Flower Classification 
+Iris Flower Classification
 
-Project Overview
-
-This project classifies Iris flowers into three species: Setosa, Versicolor, and Virginica using machine learning algorithms.
-
-Developed as part of the Oasis Infobyte AI/ML Internship – Task 1.
+A machine learning project that predicts the species of an iris flower (Setosa, Versicolor or Virginica) from its physical measurements.
 
 Dataset
 
-Loaded from "sklearn.datasets.load_iris()".
+The built-in Iris dataset from sklearn.datasets.load_iris(): 150 samples, 4 numerical features (sepal length and width, petal length and width), 3 balanced classes and no missing values.
 
-- 150 samples
-- 4 numerical features
-- 3 target classes
+Tech Stack
 
-Features
-
-- Sepal Length
-- Sepal Width
-- Petal Length
-- Petal Width
-
-Technologies
-
-- Python
-- Pandas and NumPy
-- Matplotlib and Seaborn
-- Scikit-learn
-- Jupyter Notebook
+Python, pandas, NumPy, scikit-learn, matplotlib, seaborn, Jupyter Notebook
 
 Workflow
+Load the dataset
+Exploratory Data Analysis (shape, data types, null values, descriptive statistics)
+Visualisations (class distribution, pairplot, box plots)
+Stratified 80/20 train/test split
+Feature selection discussion (ANOVA F-scores)
+Train Logistic Regression and K-Nearest Neighbors
+Evaluate with accuracy, confusion matrix, classification report and 5-fold cross-validation
+Results
+Model	Cross-validation accuracy	Test accuracy
+Logistic Regression	96.7%	96.67%
+K-Nearest Neighbors (k=5)	97.5%	100%
 
-1. Data Loading
-2. Exploratory Data Analysis
-3. Data Visualization
-4. Train-Test Split (80/20)
-5. Model Training
-6. Model Evaluation
-7. Model Comparison
+Best model: KNN. It scored slightly higher on both measures. The difference is very small, so it is not conclusive on a dataset of this size.
 
-Models and Results
+Key Insights
+Petal length and petal width are the most discriminative features.
+Setosa is clearly separated from the other two species.
+Versicolor and Virginica overlap slightly.
+How to Run
+bash
+pip install numpy pandas scikit-learn matplotlib seaborn notebook
+jupyter notebook HossamBadawy_Task1.ipynb
+Author
 
-Model| Accuracy
-Logistic Regression| 96.67%
-K-Nearest Neighbors (KNN)| 100%
-
-KNN achieved the highest accuracy on the selected test dataset.
-
-Conclusion
-
-The project demonstrates how machine learning can classify Iris flower species based on their physical measurements.
-
-Internship: Oasis Infobyte AI/ML Internship
-
-Task: Task 1 – Iris Flower Classification
-
-Author: Hossam Badawy
+Hossam Badawy
