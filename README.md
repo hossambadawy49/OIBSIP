@@ -1,2 +1,2 @@
 # OIBSIP
-Oasis Infobyte AI/ML Internship Projects
+Oasis Infobyte Data Science Internship Projects
